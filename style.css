@@ -12,11 +12,11 @@ html,body{
 body {
     display: flex;
     flex-direction: column;
-    background-color: rgb(43, 39, 39);
+    background-color: rgb(41, 39, 43);
 }
 
 h1{
-    color: rgb(34, 255, 0);
+    color: rgb(255, 0, 21);
 }
 
 button{
